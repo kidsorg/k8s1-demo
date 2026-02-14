@@ -5,7 +5,7 @@ metadata:
   labels:
     app: webapp
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: webapp
@@ -21,8 +21,5 @@ spec:
             - containerPort: 80
           resources:
             requests:
-              cpu: 1
-              memory: "1Gi"
-#            limits:
-#              cpu:
-#              memory: "1Gi"
+              cpu: 100m
+              memory: "500Mi"

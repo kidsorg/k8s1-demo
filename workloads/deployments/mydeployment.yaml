@@ -13,8 +13,10 @@ spec:
     spec:
       containers:
         - name: mywebapp
-          image: nginx:stable-perl
-  replicas: 3
+          image: nginx:latest
+  replicas: 10
   selector:
     matchLabels:
       type: webapp
+  strategy:
+    type: Recreate

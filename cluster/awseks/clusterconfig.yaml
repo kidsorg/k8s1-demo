@@ -2,15 +2,43 @@ apiVersion: eksctl.io/v1alpha5
 kind: ClusterConfig
 
 metadata:
-  name: "uat-dev"
-  region: "ap-south-1"
-  version: "1.23"
+  name: "uat-demo"
+  region: "us-east-1"
+  version: "1.32"
 
 nodeGroups:
   - name: ng-1
-    instanceType: t3.medium
-    desiredCapacity: 3
+    instanceType: t2.medium
+    desiredCapacity: 2
     volumeSize: 30
-    privateNetworking: true
+    #    privateNetworking: true
     ssh:
-      publicKeyName: jdk
+      publicKeyName: privatekey
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -7,7 +7,21 @@ spec:
 #    - name: dockerhubsecret
   containers:
     - name: student-app
-      image: nginx:21t67et46
+      image: nginx
+      ports:
+        - containerPort: 80
+      imagePullPolicy: Always
+
+---
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: webapp
+spec:
+  containers:
+    - name: app
+      image: nginx
       ports:
         - containerPort: 80
       imagePullPolicy: Always

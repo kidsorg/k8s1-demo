@@ -20,5 +20,5 @@ spec:
       tolerations:
         - key: "type"
           operator: "Equal"
-          value: "web"
+          value: "wbapp"
           effect: "NoSchedule"
